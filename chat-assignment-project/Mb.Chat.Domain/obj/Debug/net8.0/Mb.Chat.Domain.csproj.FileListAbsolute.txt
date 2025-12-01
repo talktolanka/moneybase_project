@@ -1,0 +1,11 @@
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/bin/Debug/net8.0/Mb.Chat.Domain.deps.json
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/bin/Debug/net8.0/Mb.Chat.Domain.dll
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/bin/Debug/net8.0/Mb.Chat.Domain.pdb
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/obj/Debug/net8.0/Mb.Chat.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/obj/Debug/net8.0/Mb.Chat.Domain.AssemblyInfoInputs.cache
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/obj/Debug/net8.0/Mb.Chat.Domain.AssemblyInfo.cs
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/obj/Debug/net8.0/Mb.Chat.Domain.csproj.CoreCompileInputs.cache
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/obj/Debug/net8.0/Mb.Chat.Domain.dll
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/obj/Debug/net8.0/refint/Mb.Chat.Domain.dll
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/obj/Debug/net8.0/Mb.Chat.Domain.pdb
+/Users/jk/Documents/jobs/moneybase/chat-assignment-project/Mb.Chat.Domain/obj/Debug/net8.0/ref/Mb.Chat.Domain.dll

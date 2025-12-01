@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mb.Chat.Api", "Mb.Chat.Api\Mb.Chat.Api.csproj", "{2524859D-4172-41AA-BBCB-D85EAA1E11A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mb.Chat.Domain", "Mb.Chat.Domain\Mb.Chat.Domain.csproj", "{0644CEE4-EEB0-413B-BCE9-E94B5AA6FAF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mb.Chat.Worker", "Mb.Chat.Worker\Mb.Chat.Worker.csproj", "{33A3E675-7A27-4AFA-A71A-C8DC14266615}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2524859D-4172-41AA-BBCB-D85EAA1E11A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2524859D-4172-41AA-BBCB-D85EAA1E11A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2524859D-4172-41AA-BBCB-D85EAA1E11A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2524859D-4172-41AA-BBCB-D85EAA1E11A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0644CEE4-EEB0-413B-BCE9-E94B5AA6FAF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0644CEE4-EEB0-413B-BCE9-E94B5AA6FAF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0644CEE4-EEB0-413B-BCE9-E94B5AA6FAF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0644CEE4-EEB0-413B-BCE9-E94B5AA6FAF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33A3E675-7A27-4AFA-A71A-C8DC14266615}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33A3E675-7A27-4AFA-A71A-C8DC14266615}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33A3E675-7A27-4AFA-A71A-C8DC14266615}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33A3E675-7A27-4AFA-A71A-C8DC14266615}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "yvpwsvvS0NSOuEIlJkKFuAuTMF6wVnTqnIBZ0FWsPxs=",
+  "Source": "Mb.Chat.Api",
+  "BasePath": "_content/Mb.Chat.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
